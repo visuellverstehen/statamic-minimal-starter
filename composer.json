@@ -1,0 +1,9 @@
+{
+    "name": "visuellverstehen/statamic-minimal-starter",
+    "extra": {
+        "statamic": {
+            "name": "Minimal Starter",
+            "description": "a minimal starter, that comes with pre-configured prettier and eslint"
+        }
+    }
+}
